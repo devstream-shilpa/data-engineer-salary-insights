@@ -1,0 +1,9 @@
+# Data files (downloaded locally, too large for the repository)
+data/*.csv
+*.duckdb
+*.duckdb.wal
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
